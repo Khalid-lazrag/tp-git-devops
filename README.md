@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TP Git DevOps
 
 Projet d'apprentissage Git pour le cours DevOps.
@@ -8,3 +9,6 @@ Projet d'apprentissage Git pour le cours DevOps.
 
 ## Auteur : Votre Nom
 # Correctif v2.0.1
+=======
+# tp-git-devops
+>>>>>>> 87237bd824b5a0769705ac2ca027b64a0cb50e26
